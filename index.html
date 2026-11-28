@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pt-BR">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>Mundo Pet</title>
+  <main>
+    <header><b>◈　Mundo Pet</b><small>Agenda</small></header>
+    <h1>Agenda do dia</h1>
+    <label>Data<input id="day" type="date" required /></label>
+    <div class="grid">
+      <section></section>
+      <form>
+        <h2>Novo horário</h2>
+        <label>Pet<input name="pet" required /></label
+        ><label>Tutor<input name="tutor" required /></label
+        ><label>Telefone<input type="tel" required name="phone" /></label
+        ><label>Serviço<input name="service" required /></label
+        ><label
+          >Horário<input
+            type="time"
+            min="08:00"
+            max="19:00"
+            step="3600"
+            name="time"
+            required /></label
+        ><button>Agendar</button><output></output>
+      </form>
+    </div>
+  </main>
+</html>
